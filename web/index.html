@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ESP32 控制</title>
+  <style>
+    body    { font-family: sans-serif; text-align: center; margin-top: 60px; }
+    h1      { color: #333; }
+    .status { font-size: 24px; margin: 24px 0; }
+    a       { display: inline-block; padding: 18px 36px; margin: 12px;
+              font-size: 20px; text-decoration: none; border-radius: 12px; color: #fff; }
+    .on     { background: #4caf50; }
+    .off    { background: #f44336; }
+  </style>
+</head>
+<body>
+  <h1>ESP32 LED 控制</h1>
+  <p class="status">当前状态：__STATUS__</p>
+  <a href="/on"  class="on">开灯</a>
+  <a href="/off" class="off">关灯</a>
+</body>
+</html>
